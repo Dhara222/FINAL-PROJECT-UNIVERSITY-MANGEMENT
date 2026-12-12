@@ -30,15 +30,15 @@ It maintains student, instructor, department, course, and enrollment records usi
 ---
 🗂️ Database Structure
 
-Database Name: "UniversityCourseManagment"
+**Database Name:** `UniversityCourseManagement`
 
-Table Name| Columns
-Departments| DepartmentID, DepartmentName
-Students| StudentID, FirstName, LastName, Email, BirthDate, EnrollmentDate
-Courses| CourseID, CourseName, DepartmentID, Credits
-Instructors| InstructorID, FirstName, LastName, Email, DepartmentID, Salary
-Enrollments| EnrollmentID, StudentID, CourseID, EnrollmentDate
----
+| Sr. No. | Table Name | Description |
+|:---:|---|---|
+| 01 | Students | Stores student details |
+| 02 | Courses | Stores course information |
+| 03 | Instructors | Stores instructor details |
+| 04 | Enrollments | Manages student course enrollments |
+| 05 | Departments | Stores department information |
 
 🔗 Relationships
 
